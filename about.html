@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới Thiệu - Dự Án AI</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Giao diện CSS -->
+    <style>
+        body { font-family: sans-serif; background-color: #f0f4f8; margin: 0; display: flex; flex-direction: column; min-height: 100vh; color: #333; }
+        header { background: white; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        .logo { font-weight: bold; font-size: 1.2rem; color: #3b82f6; }
+        nav a { text-decoration: none; color: #555; margin-left: 20px; font-weight: 500; }
+        nav a:hover, nav a.active { color: #3b82f6; }
+        
+        main { flex: 1; padding: 30px 20px; max-width: 800px; margin: 0 auto; }
+        .card { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); line-height: 1.6; }
+        
+        h1 { text-align: center; color: #3b82f6; }
+        h2 { color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 10px; margin-top: 30px; }
+        h2:first-of-type { margin-top: 0; }
+        
+        ul { padding-left: 20px; }
+        li { margin-bottom: 10px; }
+        footer { text-align: center; padding: 15px; background: white; color: #888; border-top: 1px solid #eee; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><i class="fa-solid fa-person-rays"></i> Pose Classifier</div>
+        <nav>
+            <a href="index.html">Trang Chủ</a>
+            <a href="about.html" class="active">Giới Thiệu</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="card">
+            <h1>Về Dự Án</h1>
+            <p style="text-align: center; color: #666; margin-bottom: 30px;">Ứng dụng nhận diện tư thế ngồi học sử dụng Machine Learning.</p>
+
+            <h2>Tổng quan</h2>
+            <p>Dự án được xây dựng nhằm hỗ trợ học sinh điều chỉnh tư thế ngồi học, giúp phòng tránh các bệnh học đường như cong vẹo cột sống và cận thị.</p>
+
+            <h2>Công nghệ sử dụng</h2>
+            <ul>
+                <li><strong>Nền tảng:</strong> Teachable Machine của Google.</li>
+                <li><strong>Mô hình:</strong> Pose Project (Nhận diện khung xương).</li>
+                <li><strong>Thư viện:</strong> TensorFlow.js để chạy trực tiếp trên web.</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>&copy; 2025 Dự án AI Giám Sát Tư Thế. Thực hiện bởi Lê Hưng và Lê Dũng.</footer>
+
+</body>
+</html>
